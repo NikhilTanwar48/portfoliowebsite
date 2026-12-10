@@ -1049,16 +1049,21 @@ export default function BentoPortfolio() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={() => setSelectedProject(null)}
-            className="fixed inset-0 z-50 bg-black/60 backdrop-blur-md flex items-center justify-center p-4"
+            className="fixed inset-0 z-50 bg-black/30 dark:bg-black/55 flex items-center justify-center p-4"
           >
             <motion.div
               initial={{ opacity: 0, scale: 0.96, y: 12 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.96, y: 12 }}
               onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-xl rounded-3xl p-[1.5px] bg-gradient-to-br from-sky-400/60 via-purple-500/40 to-emerald-400/50 shadow-2xl"
+              className="relative w-full max-w-xl rounded-3xl shadow-2xl"
             >
-              <div className="rounded-[22.5px] bento-glass p-6 sm:p-8 space-y-5">
+              {/* Isolated Apple-Glass Material Layer */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 rounded-3xl bento-glass ring-1 ring-inset ring-white/30 dark:ring-white/15"
+              />
+              <div className="relative z-10 p-6 sm:p-8 space-y-5">
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <span
