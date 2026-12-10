@@ -98,29 +98,29 @@ const bentoProjects: Project[] = [
   },
   {
     title: "E-Commerce Sales Forecasting",
-    subtitle: "Longitudinal Time-Series Demand Modeling",
-    metric: "0.89 R²",
-    metricSub: "500K+ retail transactions",
+    subtitle: "Leak-Free Chronological Time-Series Revenue Modeling",
+    metric: "0.71 R²",
+    metricSub: "12.23% MAPE • -16.4% MAE",
     badgeClass:
       "text-purple-600 dark:text-purple-400 bg-purple-500/15 border-purple-500/30",
     spanClass: "md:col-span-12",
-    scale: "500K+ Transactions",
+    scale: "1.01M+ Transactions",
     description:
-      "Independently processed 500K+ historical transactions to uncover seasonal purchasing trends and engineer Decision Tree and XGBoost forecasting models—translating demand cycles into concrete sales and marketing strategies.",
+      "Built a leak-free chronological forecasting pipeline on 1.07M+ Online Retail II transactions (1.01M+ clean rows, £17.94M revenue) to predict 1-week-ahead (6-trading-day) average daily revenue using Linear Regression, Decision Tree, and tuned XGBoost.",
     highlights: [
-      "Cleaned and aggregated 500K+ transactions to reveal multi-month seasonality and peak demand windows.",
-      "Built and tuned Linear Regression, Decision Trees, and XGBoost models achieving an R² of 0.89.",
-      "Derived actionable inventory and campaign timing recommendations from forecast outputs.",
+      "Cleaned 1.07M raw transactions down to 1.01M+ valid rows (£17.94M revenue), uncovering +70.8% Q4 seasonality and 85.0% UK revenue concentration.",
+      "Engineered 27 strictly causal features (cyclical calendar, rolling/EMA demand, momentum, and lags) with an 80/20 chronological split and 5-fold TimeSeriesSplit tuning.",
+      "Tuned XGBoost achieved 0.71 R² (12.23% MAPE) on the out-of-time Q4 holdout set, reducing MAE by 16.4% compared to Linear Regression.",
     ],
     tags: [
       "Python",
-      "NumPy",
       "XGBoost",
+      "Scikit-Learn",
+      "Pandas",
+      "NumPy",
       "Time-Series",
-      "Decision Trees",
-      "Power BI",
     ],
-    github: "",
+    github: "https://github.com/NikhilTanwar48/ecommerce-sales-forecasting",
     visualType: "r2",
   },
 ];
@@ -547,7 +547,7 @@ export default function BentoPortfolio() {
                 <p className="font-mono text-xs text-muted-foreground uppercase">
                   Data Engineered
                 </p>
-                <p className="font-mono text-3xl font-bold mt-1">620K+</p>
+                <p className="font-mono text-3xl font-bold mt-1">1.1M+</p>
                 <p className="text-xs text-muted-foreground mt-1">
                   GTFS, Airbnb &amp; e-commerce rows
                 </p>
@@ -688,14 +688,14 @@ export default function BentoPortfolio() {
                         <>
                           <div className="flex justify-between font-mono text-[11px]">
                             <span className="text-muted-foreground">
-                              Explained Variance (R² across 500K+ rows)
+                              Holdout R² (XGBoost across 1.01M+ rows)
                             </span>
                             <span className="text-purple-600 dark:text-purple-400 font-semibold">
-                              0.89 R²
+                              0.71 R²
                             </span>
                           </div>
                           <div className="h-2 w-full rounded-full bg-black/10 dark:bg-white/10 overflow-hidden">
-                            <div className="h-full w-[89%] rounded-full bg-gradient-to-r from-purple-500 to-sky-500" />
+                            <div className="h-full w-[71%] rounded-full bg-gradient-to-r from-purple-500 to-sky-500" />
                           </div>
                         </>
                       )}
@@ -725,10 +725,12 @@ export default function BentoPortfolio() {
                           target="_blank"
                           rel="noopener noreferrer"
                           onClick={(e) => e.stopPropagation()}
-                          className="p-2 rounded-lg border border-black/10 dark:border-white/15 bg-white/40 dark:bg-white/5 hover:bg-white/70 dark:hover:bg-white/15 transition"
-                          aria-label="Source Code"
+                          className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-black/10 dark:border-white/15 bg-white/50 dark:bg-white/10 hover:bg-white/80 dark:hover:bg-white/20 font-mono text-xs font-medium text-foreground transition"
+                          aria-label="View GitHub Repository"
                         >
                           <Github className="h-3.5 w-3.5" />
+                          <span>GitHub</span>
+                          <ArrowUpRight className="h-3 w-3 opacity-70" />
                         </a>
                       )}
                     </div>
