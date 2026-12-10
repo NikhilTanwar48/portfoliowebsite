@@ -1061,7 +1061,7 @@ export default function BentoPortfolio() {
               {/* Isolated Apple-Glass Material Layer */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-0 rounded-3xl bento-glass ring-1 ring-inset ring-white/30 dark:ring-white/15"
+                className="pointer-events-none absolute inset-0 rounded-3xl modal-glass ring-1 ring-inset ring-white/30 dark:ring-white/15"
               />
               <div className="relative z-10 p-6 sm:p-8 space-y-5">
                 <div className="flex items-start justify-between gap-4">

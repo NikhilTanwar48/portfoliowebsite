@@ -147,6 +147,37 @@
     0 16px 40px -12px rgba(0, 0, 0, 0.6);
 }
 
+/* Dedicated Modal Glass (edit here to adjust only the project popup) */
+.modal-glass {
+  background: linear-gradient(
+    180deg,
+    oklch(0.935 0.01 155 / 0.62) 0%,
+    oklch(0.91 0.012 155 / 0.44) 100%
+  );
+  backdrop-filter: blur(26px) saturate(135%);
+  -webkit-backdrop-filter: blur(26px) saturate(135%);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    inset 0 1.5px 0 0 var(--glass-rim),
+    inset 0 -1px 0 0 rgba(15, 23, 42, 0.05),
+    0 12px 36px -12px rgba(15, 23, 42, 0.08);
+}
+
+.dark .modal-glass {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.09) 0%,
+    rgba(15, 18, 28, 0.48) 100%
+  );
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    inset 0 1.5px 0 0 rgba(255, 255, 255, 0.28),
+    inset 0 -1px 0 0 rgba(255, 255, 255, 0.04),
+    0 16px 40px -12px rgba(0, 0, 0, 0.6);
+}
+
 /* Global Cursor-Reactive Metallic Text Finish across the Website */
 :root {
   --cursor-x: -1000px;
