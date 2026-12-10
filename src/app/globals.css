@@ -154,7 +154,7 @@
     oklch(0.935 0.01 155 / 0.62) 0%,
     oklch(0.91 0.012 155 / 0.44) 100%
   );
-  backdrop-filter: blur(38px) saturate(135%);
+  backdrop-filter: blur(68px) saturate(135%);
   -webkit-backdrop-filter: blur(26px) saturate(135%);
   border: 1px solid var(--glass-border);
   box-shadow:
@@ -169,7 +169,7 @@
     rgba(255, 255, 255, 0.09) 0%,
     rgba(15, 18, 28, 0.48) 100%
   );
-  backdrop-filter: blur(40px) saturate(180%);
+  backdrop-filter: blur(70px) saturate(180%);
   -webkit-backdrop-filter: blur(28px) saturate(180%);
   border: 1px solid rgba(255, 255, 255, 0.12);
   box-shadow:
